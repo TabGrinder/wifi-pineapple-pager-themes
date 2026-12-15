@@ -15,29 +15,34 @@ Twin suns glow in the reflection on a polished helmet. A column of six controls 
 
 ## Installation
 
-Copy `03_star_wars/` to `/root/themes/` or `/mmc/root/themes/`. Open **Settings → General → Theme** and look for **Star Wars** or the folder name `03_star_wars`. Switch back to Wargames before removing the folder.
+1. Copy `03_star_wars/` to `/root/themes/` or `/mmc/root/themes/` on your Pager.
+2. Open **Settings → General → Theme** and select **Star Wars**. If the menu shows folder names, choose `03_star_wars`.
+
+Switch to **Wargames** before replacing or removing the theme.
+
+## Keyboard and lock screens
+
+| Lowercase | Numeric |
+| --- | --- |
+| ![Lowercase keyboard](assets/keyboard/keyboard_layout_lower.png) | ![Numeric keypad](assets/keyboard/keyboard_layout_numeric.png) |
+| **Buttons locked** | **Screen locked** |
+| ![Button lock](assets/buttons_locked.png) | ![Screen lock](assets/lock_screen.png) |
+
+The [keyboard folder](assets/keyboard/) also includes uppercase, symbol, IP address and hexadecimal layouts. The Pager draws the selection outline and input text as you type.
 
 ## Known limitations
 
-The preview uses sample status indicators. Live text and icons depend on the device. The keyboard uses the native key positions. On both Open Source Licenses pages, A and B are mapped to Back. Validation in Theme Studio Pro and testing on a physical Pager are pending. Other firmware versions may render menus differently.
-
-## Keyboard and lock screen
-
-| Lowercase | Numeric | Button lock |
-| --- | --- | --- |
-| ![Lowercase layout](assets/keyboard/keyboard_layout_lower.png) | ![Numeric layout](assets/keyboard/keyboard_layout_numeric.png) | ![Button lock](assets/buttons_locked.png) |
-
-The [keyboard folder](assets/keyboard/) also includes uppercase, symbol, IP address and hexadecimal layouts. The Pager displays your input and the selection outline at runtime. The lock screen uses a separate text layer for the unlock prompt.
+The Dashboard preview uses sample status indicators. Validation in Theme Studio Pro and testing on a physical Pager are pending. Other firmware versions may display menus differently.
 
 ## Artwork
 
-- Dashboard — `assets/dashboard/wargames_bg_updated.png`
-- Payloads — `assets/payloads_dashboard/payloads_bg.png`
-- Recon — `assets/recon/recon_dashboard.png`
-- PineAP — `assets/pineap_bg.png`
-- Alerts — `assets/alerts_dashboard/alerts_bg.png`
-- Settings — `assets/settings_bg.png`
-- Pager Portal — `assets/pager_portal/pager_portal_dashboard_bg2.png`
+- [Dashboard](assets/dashboard/wargames_bg_updated.png)
+- [Payloads](assets/payloads_dashboard/payloads_bg.png)
+- [Recon](assets/recon/recon_dashboard.png)
+- [PineAP](assets/pineap_bg.png)
+- [Alerts](assets/alerts_dashboard/alerts_bg.png)
+- [Settings](assets/settings_bg.png)
+- [Pager Portal](assets/pager_portal/pager_portal_dashboard_bg2.png)
 
 ## Palette
 
@@ -83,6 +88,8 @@ Suggested lighting uses `#FFE35D` for the D-pad, `#B2E6FF` for A and `#FF806B` f
 
 ## Credits and license
 
-The [MIT License](LICENSE) covers the contributors’ original layout work, icons and documentation to the extent they hold the rights. The illustrations are AI-generated fan art. The MIT grant does not cover third-party characters, designs, logos or trademarks.
+Based on [Wargames by Hak5](https://github.com/hak5/wifipineapplepager-themes/tree/master/themes/wargames). The original Hak5 files remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved.
 
-This theme adapts **Wargames** by Hak5 LLC. The inherited components and assets remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved. This is an independent fan project. Neither Hak5 nor the featured rights holders endorse it.
+The [MIT License](LICENSE) covers the contributors’ original layouts, icons and documentation to the extent they own those rights. The illustrations are AI-generated fan art. Third-party characters, designs, logos and trademarks are excluded from the MIT grant.
+
+This independent project has no affiliation with or endorsement from Hak5 or the featured franchises. Check permissions before redistributing third-party material.

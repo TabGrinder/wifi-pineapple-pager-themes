@@ -1,59 +1,62 @@
 # WiFi Pineapple Pager Themes
 
-Thirteen unofficial fan themes for the Hak5 WiFi Pineapple Pager. Each folder includes a Dashboard preview, seven main scenes, six keyboard layouts and themed system screens for the 480 × 222 display. Pick a theme below to see its inspiration, palette and installation notes.
+Choose from 13 unofficial themes for the Hak5 WiFi Pineapple Pager. Each one includes artwork for seven screens, six keyboard layouts, custom startup and lock screens, and a palette with HEX and RGB565 values.
 
-## What’s included
+**Collection v2.1.0** · 480 × 222 pixels · Target firmware 2.1.0-stable · Theme framework 0.9
 
-Each theme covers the Dashboard, Pager Portal, Alerts, Payloads, Recon, PineAP and Settings. The same palette carries through to the keyboards, startup screens, lock screens, status indicators, dialogs, quick settings and system warnings. The Pager draws live text and input at runtime.
+[Installation](#installation) · [Theme catalog](#theme-catalog) · [Editing and compatibility](#editing-and-compatibility) · [Credits and license](#credits-and-license)
 
-| Halo keyboard | Vice City keypad | Dune III button lock |
+| Halo keyboard | GTA VI keypad | Dune III button lock |
 | --- | --- | --- |
-| ![Halo keyboard](themes/02_halo/assets/keyboard/keyboard_layout_lower.png) | ![GTA VI numeric keyboard](themes/04_gta_6/assets/keyboard/keyboard_layout_numeric.png) | ![Dune III button lock](themes/01_dune_3/assets/buttons_locked.png) |
+| ![Halo lowercase keyboard](themes/02_halo/assets/keyboard/keyboard_layout_lower.png) | ![GTA VI numeric keypad](themes/04_gta_6/assets/keyboard/keyboard_layout_numeric.png) | ![Dune III button lock](themes/01_dune_3/assets/buttons_locked.png) |
 
-## Install a theme
+## Installation
 
-If you already use a theme with the same folder name, switch to Wargames and back up the old folder first. Replace the whole folder so that the lock screen text, keyboard outlines and backgrounds stay in sync.
+1. Download and extract the repository. Open [themes](themes/) and choose a numbered folder.
+2. Copy the entire folder to `/root/themes/` or `/mmc/root/themes/` on your Pager. For example, Halo’s manifest should be at `/root/themes/02_halo/theme.json`.
+3. Open **Settings → General → Theme** and select the theme.
 
-1. Open [themes/](themes/) and copy one numbered folder to `/root/themes/` or `/mmc/root/themes/` on the Pager. Create the destination folder if needed.
-2. Keep `theme.json`, `components/` and `assets/` together. For example, Halo’s manifest should be at `/root/themes/02_halo/theme.json`.
-3. Open **Settings → General → Theme** and select the theme. To restore the original interface, select **Wargames** before deleting the custom folder.
+To update or remove a theme, switch to **Wargames** first. Back up the old folder before replacing it.
 
 ## Theme catalog
 
-The three Fortnite themes use different layouts. **Fortnite** has two rows of controls, **Fortnite MEGA** has a vertical menu, and **Fortnite The Island** has a single row beneath the Battle Bus. All three have separate installation folders.
+Select a theme name for keyboard previews, artwork and color values. Select a Dashboard image to see it at full size.
 
-These are fan theme names. **Dune III** follows the lettering on the Dashboard. **GTA VI** features the “Vice City” title. **Fortnite The Island** takes its name from the on-screen caption.
+| Theme | Dashboard | Folder |
+| --- | :---: | --- |
+| [Dune III](themes/01_dune_3/) | <a href="themes/01_dune_3/preview.png"><img src="themes/01_dune_3/preview.png" width="360" alt="Dune III Dashboard"></a> | `01_dune_3` |
+| [Halo](themes/02_halo/) | <a href="themes/02_halo/preview.png"><img src="themes/02_halo/preview.png" width="360" alt="Halo Dashboard"></a> | `02_halo` |
+| [Star Wars](themes/03_star_wars/) | <a href="themes/03_star_wars/preview.png"><img src="themes/03_star_wars/preview.png" width="360" alt="Star Wars Dashboard"></a> | `03_star_wars` |
+| [GTA VI](themes/04_gta_6/) | <a href="themes/04_gta_6/preview.png"><img src="themes/04_gta_6/preview.png" width="360" alt="GTA VI Dashboard"></a> | `04_gta_6` |
+| [The Legend of Zelda](themes/05_the_legend_of_zelda/) | <a href="themes/05_the_legend_of_zelda/preview.png"><img src="themes/05_the_legend_of_zelda/preview.png" width="360" alt="The Legend of Zelda Dashboard"></a> | `05_the_legend_of_zelda` |
+| [Apex Legends](themes/06_apex_legends/) | <a href="themes/06_apex_legends/preview.png"><img src="themes/06_apex_legends/preview.png" width="360" alt="Apex Legends Dashboard"></a> | `06_apex_legends` |
+| [Call of Duty](themes/07_call_of_duty/) | <a href="themes/07_call_of_duty/preview.png"><img src="themes/07_call_of_duty/preview.png" width="360" alt="Call of Duty Dashboard"></a> | `07_call_of_duty` |
+| [PUBG](themes/08_pubg/) | <a href="themes/08_pubg/preview.png"><img src="themes/08_pubg/preview.png" width="360" alt="PUBG Dashboard"></a> | `08_pubg` |
+| [Free Fire](themes/09_free_fire/) | <a href="themes/09_free_fire/preview.png"><img src="themes/09_free_fire/preview.png" width="360" alt="Free Fire Dashboard"></a> | `09_free_fire` |
+| [Fortnite](themes/10_fortnite/) | <a href="themes/10_fortnite/preview.png"><img src="themes/10_fortnite/preview.png" width="360" alt="Fortnite Dashboard"></a> | `10_fortnite` |
+| [Fortnite MEGA](themes/11_fortnite_mega/) | <a href="themes/11_fortnite_mega/preview.png"><img src="themes/11_fortnite_mega/preview.png" width="360" alt="Fortnite MEGA Dashboard"></a> | `11_fortnite_mega` |
+| [Mortal Kombat](themes/12_mortal_kombat/) | <a href="themes/12_mortal_kombat/preview.png"><img src="themes/12_mortal_kombat/preview.png" width="360" alt="Mortal Kombat Dashboard"></a> | `12_mortal_kombat` |
+| [Fortnite The Island](themes/13_fortnite_the_island/) | <a href="themes/13_fortnite_the_island/preview.png"><img src="themes/13_fortnite_the_island/preview.png" width="360" alt="Fortnite The Island Dashboard"></a> | `13_fortnite_the_island` |
 
-| Theme | Dashboard | Folder | Theme version |
-| --- | --- | --- | --- |
-| [Dune III](themes/01_dune_3/) | <img src="themes/01_dune_3/preview.png" alt="Dune III Dashboard" width="240"> | `01_dune_3` | 2.1.0 |
-| [Halo](themes/02_halo/) | <img src="themes/02_halo/preview.png" alt="Halo Dashboard" width="240"> | `02_halo` | 2.1.0 |
-| [Star Wars](themes/03_star_wars/) | <img src="themes/03_star_wars/preview.png" alt="Star Wars Dashboard" width="240"> | `03_star_wars` | 2.1.0 |
-| [GTA VI](themes/04_gta_6/) | <img src="themes/04_gta_6/preview.png" alt="GTA VI Dashboard" width="240"> | `04_gta_6` | 2.1.0 |
-| [The Legend of Zelda](themes/05_the_legend_of_zelda/) | <img src="themes/05_the_legend_of_zelda/preview.png" alt="The Legend of Zelda Dashboard" width="240"> | `05_the_legend_of_zelda` | 2.1.0 |
-| [Apex Legends](themes/06_apex_legends/) | <img src="themes/06_apex_legends/preview.png" alt="Apex Legends Dashboard" width="240"> | `06_apex_legends` | 2.1.0 |
-| [Call of Duty](themes/07_call_of_duty/) | <img src="themes/07_call_of_duty/preview.png" alt="Call of Duty Dashboard" width="240"> | `07_call_of_duty` | 2.1.0 |
-| [PUBG](themes/08_pubg/) | <img src="themes/08_pubg/preview.png" alt="PUBG Dashboard" width="240"> | `08_pubg` | 2.1.0 |
-| [Free Fire](themes/09_free_fire/) | <img src="themes/09_free_fire/preview.png" alt="Free Fire Dashboard" width="240"> | `09_free_fire` | 2.1.0 |
-| [Fortnite](themes/10_fortnite/) | <img src="themes/10_fortnite/preview.png" alt="Fortnite Dashboard" width="240"> | `10_fortnite` | 2.1.0 |
-| [Fortnite MEGA](themes/11_fortnite_mega/) | <img src="themes/11_fortnite_mega/preview.png" alt="Fortnite MEGA Dashboard" width="240"> | `11_fortnite_mega` | 2.1.0 |
-| [Mortal Kombat](themes/12_mortal_kombat/) | <img src="themes/12_mortal_kombat/preview.png" alt="Mortal Kombat Dashboard" width="240"> | `12_mortal_kombat` | 2.1.0 |
-| [Fortnite The Island](themes/13_fortnite_the_island/) | <img src="themes/13_fortnite_the_island/preview.png" alt="Fortnite The Island Dashboard" width="240"> | `13_fortnite_the_island` | 2.1.0 |
+The three Fortnite themes can be installed together. **Fortnite** uses two rows of tiles, **Fortnite MEGA** places the menu on the left, and **Fortnite The Island** uses a single row.
 
-## Compatibility and editing
+## Editing and compatibility
 
-The themes target [firmware 2.1.0-stable](https://downloads.hak5.org/pineapple/pager) and use theme framework 0.9. Theme versions in the catalog refer to the designs. Each theme retains the Wargames fallback menu. On both Open Source Licenses pages, A and B are mapped to Back.
+These themes target [Pager firmware 2.1.0-stable](https://downloads.hak5.org/pineapple/pager) and retain the Wargames fallback menu. The previews use sample status indicators. Validation in Theme Studio Pro and testing on a physical Pager are pending.
 
-Open the numbered folder in [Theme Studio Pro](https://themestudio.hak5.org/). Review **Problems** and **What’s new in the firmware**, then select **Emulate**. The arrow keys move the selection, Enter acts as A and Esc acts as B. Save a copy before replacing any shared assets.
+1. Open a copy of one numbered folder in [Theme Studio Pro](https://themestudio.hak5.org/).
+2. Review **Problems** and check for firmware changes.
+3. Select **Emulate**. Use the arrow keys for the D-pad, Enter for A and Esc for B.
+4. Test navigation, text input and both lock screens on the Pager before sharing your changes.
 
-The previews use sample data. Validation in Theme Studio Pro and testing on a physical Pager are pending. See the [editing guide](https://documentation.hak5.org/theme-studio/getting-started/your-first-theme) for details.
+[Theme Studio guide](https://documentation.hak5.org/theme-studio/getting-started/your-first-theme) · [Official Pager themes](https://github.com/hak5/wifipineapplepager-themes)
 
 ## Credits and license
 
-The [MIT License](LICENSE) covers the contributors’ original layout work, icons and documentation to the extent they hold the rights. The illustrations are AI-generated fan art. The MIT grant does not cover third-party characters, designs, logos or trademarks.
+Based on [Wargames by Hak5](https://github.com/hak5/wifipineapplepager-themes/tree/master/themes/wargames). The original Hak5 files remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved.
 
-The themes adapt **Wargames** by Hak5 LLC. The inherited components and assets remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved. This is an independent fan project. Neither Hak5 nor the featured rights holders endorse it.
+The [MIT License](LICENSE) covers the contributors’ original layouts, icons and documentation to the extent they own those rights. The illustrations are AI-generated fan art. Third-party characters, designs, logos and trademarks are excluded from the MIT grant.
 
-WiFi Pineapple and DuckyScript are trademarks of Hak5 LLC. Franchise names and imagery belong to their respective rights holders. Check permissions before redistributing any third-party material.
+This independent project has no affiliation with or endorsement from Hak5 or the featured franchises. Check permissions before redistributing third-party material.
 
-[Official Pager themes](https://github.com/hak5/wifipineapplepager-themes) · [Hak5 documentation](https://docs.hak5.org/)
+WiFi Pineapple and DuckyScript are trademarks of Hak5 LLC.
