@@ -4,7 +4,7 @@ Choose from 13 unofficial themes for the Hak5 WiFi Pineapple Pager. Each one inc
 
 **Collection v2.1.0** · 480 × 222 pixels · Target firmware 2.1.0-stable · Theme framework 0.9
 
-[Installation](#installation) · [Theme catalog](#theme-catalog) · [Editing and compatibility](#editing-and-compatibility) · [Credits and license](#credits-and-license)
+[Installation](#installation) · [Theme catalog](#theme-catalog) · [Editing and compatibility](#editing-and-compatibility) · [Credits and license](#credits-and-license) · [Fan content notices](#fan-content-notices)
 
 | Halo keyboard | GTA VI keypad | Dune III button lock |
 | --- | --- | --- |
@@ -53,10 +53,78 @@ These themes target [Pager firmware 2.1.0-stable](https://downloads.hak5.org/pin
 
 ## Credits and license
 
-Based on [Wargames by Hak5](https://github.com/hak5/wifipineapplepager-themes/tree/master/themes/wargames). The original Hak5 files remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved.
+This is a free, independent fan project. Neither Hak5 nor any featured franchise owner sponsors or endorses it. The illustrations are AI-generated fan art.
 
-The [MIT License](LICENSE) covers the contributors’ original layouts, icons and documentation to the extent they own those rights. The illustrations are AI-generated fan art. Third-party characters, designs, logos and trademarks are excluded from the MIT grant.
+The themes build on [Wargames by Hak5](https://github.com/hak5/wifipineapplepager-themes/tree/master/themes/wargames). Hak5’s original files remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved. WiFi Pineapple and DuckyScript are trademarks of Hak5 LLC.
 
-This independent project has no affiliation with or endorsement from Hak5 or the featured franchises. Check permissions before redistributing third-party material.
+The [MIT License](LICENSE) covers only the contributors’ original work to the extent they hold the rights. It does not license Hak5’s files or third-party characters, artwork, logos, names or trademarks. Each rights holder retains its own rights. Check the applicable terms before reusing or redistributing any of that material.
 
-WiFi Pineapple and DuckyScript are trademarks of Hak5 LLC.
+### Fan content notices
+
+**Halo**
+
+Halo © Microsoft Corporation. The unofficial Halo theme for the WiFi Pineapple Pager was created under Microsoft's "Game Content Usage Rules" using assets from Halo, and it is not endorsed by or affiliated with Microsoft.
+
+[Microsoft Game Content Usage Rules](https://www.xbox.com/en-US/Developers/Rules)
+
+**Apex Legends**
+
+This project is not endorsed by or affiliated with EA or its licensors.
+
+[EA content policy](https://help.ea.com/en/articles/security-and-rules/ea-content-policy/)
+
+**Fortnite, Fortnite MEGA and Fortnite The Island**
+
+Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.
+
+[Epic Games Fan Content Policy](https://legal.epicgames.com/en-US/epicgames/fan-art-policy)
+
+### Other franchise credits
+
+**Dune III**
+
+Inspired by Frank Herbert’s Dune and its film adaptations. The literary and film rights belong to their respective owners. This theme is independent of the Herbert estate, Legendary and Warner Bros.
+
+[Legendary terms](https://www.legendary.com/about/terms/)
+
+**Star Wars**
+
+Star Wars and its related characters and designs are the property of Lucasfilm Ltd. This fan project is not affiliated with Disney or Lucasfilm.
+
+[Lucasfilm FAQ](https://www.lucasfilm.com/who-we-are/faq/)
+
+**GTA VI**
+
+Grand Theft Auto and the related marks belong to Rockstar Games and Take-Two Interactive or their licensors. Neither company sponsors this fan project.
+
+[Rockstar policy on posting copyrighted material](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material)
+
+**The Legend of Zelda**
+
+The Legend of Zelda and its related characters and designs belong to Nintendo and its licensors. Nintendo has not sponsored or endorsed this theme.
+
+[Nintendo sharing guidelines, Q6](https://www.nintendo.co.jp/networkservice_guideline/en/index.html)
+
+**Call of Duty**
+
+Call of Duty is a trademark of Activision Publishing, Inc. This theme is independent of Activision and is not an official Call of Duty product.
+
+[Call of Duty brand terms](https://brand.callofduty.com/terms-and-conditions)
+
+**PUBG**
+
+PUBG is a registered trademark or service mark of KRAFTON, Inc. KRAFTON retains its rights in PUBG content. This fan project is unofficial.
+
+[PUBG content creation guidelines](https://pubg.com/en/clause/content_creation_guideline)
+
+**Free Fire**
+
+Garena and its licensors retain their rights in Free Fire, its characters and its artwork. This theme is not sponsored or endorsed by Garena.
+
+[Garena terms of service](https://content.garena.com/legal/tos/tos_en.html)
+
+**Mortal Kombat**
+
+Mortal Kombat, the dragon logo and related characters are trademarks and copyrighted material of Warner Bros. Entertainment Inc. This is an unofficial fan project.
+
+[Warner Bros. Games terms](https://go.wbgames.com/terms-of-use)

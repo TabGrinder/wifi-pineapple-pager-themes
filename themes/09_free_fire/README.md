@@ -88,8 +88,14 @@ Suggested lighting uses `#FFAD46` for the D-pad, `#F696FF` for A and `#FF806B` f
 
 ## Credits and license
 
-Based on [Wargames by Hak5](https://github.com/hak5/wifipineapplepager-themes/tree/master/themes/wargames). The original Hak5 files remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved.
+**Free Fire**
 
-The [MIT License](LICENSE) covers the contributors’ original layouts, icons and documentation to the extent they own those rights. The illustrations are AI-generated fan art. Third-party characters, designs, logos and trademarks are excluded from the MIT grant.
+Garena and its licensors retain their rights in Free Fire, its characters and its artwork. This theme is not sponsored or endorsed by Garena.
 
-This independent project has no affiliation with or endorsement from Hak5 or the featured franchises. Check permissions before redistributing third-party material.
+[Garena terms of service](https://content.garena.com/legal/tos/tos_en.html)
+
+This is a free, independent fan project. Neither Hak5 nor any featured franchise owner sponsors or endorses it. The illustrations are AI-generated fan art.
+
+This theme builds on [Wargames by Hak5](https://github.com/hak5/wifipineapplepager-themes/tree/master/themes/wargames). Hak5’s original files remain subject to the [Hak5 Software License Agreement](https://hak5.org/license). Copyright © 2010 Hak5 LLC. All rights reserved. WiFi Pineapple and DuckyScript are trademarks of Hak5 LLC.
+
+The [MIT License](LICENSE) covers only the contributors’ original work to the extent they hold the rights. It does not license Hak5’s files or third-party characters, artwork, logos, names or trademarks. Each rights holder retains its own rights. Check the applicable terms before reusing or redistributing any of that material.
