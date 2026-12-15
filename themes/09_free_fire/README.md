@@ -32,7 +32,7 @@ The [keyboard folder](assets/keyboard/) also includes uppercase, symbol, IP addr
 
 ## Known limitations
 
-The Dashboard preview uses sample status indicators. Validation in Theme Studio Pro and testing on a physical Pager are pending. Other firmware versions may display menus differently.
+The Dashboard preview uses sample status indicators. I tested this theme on my WiFi Pineapple Pager. I haven’t validated it in Theme Studio Pro. Other firmware versions may display menus differently.
 
 ## Artwork
 

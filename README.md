@@ -42,7 +42,7 @@ The three Fortnite themes can be installed together. **Fortnite** uses two rows 
 
 ## Editing and compatibility
 
-These themes target [Pager firmware 2.1.0-stable](https://downloads.hak5.org/pineapple/pager) and retain the Wargames fallback menu. The previews use sample status indicators. Validation in Theme Studio Pro and testing on a physical Pager are pending.
+These themes target [Pager firmware 2.1.0-stable](https://downloads.hak5.org/pineapple/pager) and retain the Wargames fallback menu. The previews use sample status indicators. I tested all 13 themes on my WiFi Pineapple Pager, including menu navigation, keyboard input and lock screens. I haven’t validated them in Theme Studio Pro.
 
 1. Open a copy of one numbered folder in [Theme Studio Pro](https://themestudio.hak5.org/).
 2. Review **Problems** and check for firmware changes.
